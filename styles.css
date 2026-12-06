@@ -506,8 +506,7 @@
     #141414;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  opacity: 0.55;
-  transition: opacity 320ms ease, border-color 320ms ease;
+  transition: border-color 320ms ease;
 }
 
 .review-track li:nth-child(2) {
@@ -521,12 +520,10 @@
     linear-gradient(155deg, #2a1812 0%, #121212 62%);
 }
 
-.review-track li.is-current {
-  border-color: #ff773955;
-  opacity: 1;
-}
+.review-track li.is-current { border-color: var(--orange); }
 
 .review-track li:not(.is-current) { cursor: pointer; }
+.review-track li:not(.is-current):hover { border-color: #ff773980; }
 
 .review-ghost {
   position: absolute;
